@@ -65,6 +65,10 @@
 }
 .subscribe-title {
     margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ffffff;
+    letter-spacing: 0.02em;
 }
 .subscribe-input {
     background-color: transparent;
@@ -72,9 +76,15 @@
     margin-right: 24px;
     width: 264px;
     border: 1px solid #ffffff;
+    height: 40px;
     padding-left: 16px;
     padding-top: 13px;
     padding-bottom: 13px;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;;
 }
 .subscribe-input::placeholder {
     color: #ffffff;
@@ -94,10 +104,13 @@
     border: none;
     color: #ffffff;
     cursor: pointer;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
     transition-property: background-color;
     transition-duration: 250ms;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
-.subskribe-button:hover {
+.subskribe-button:hover, .subskribe-button:focus {
     background-color: #31D0AA;
 }
