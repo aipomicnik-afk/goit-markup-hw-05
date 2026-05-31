@@ -131,7 +131,7 @@
     border-radius: 4px;
     height: 120px;
     padding: 8px 16px;
-    margin-bottom: 8px;
+    margin-bottom: 16px;
     border: solid 1px rgba(46, 47, 66, 0.4);
    transition-property: border-color;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -152,19 +152,19 @@
     align-items: baseline;
 }
 .chekbox-icon {
+    fill: #F4F4FD;
     opacity: 0;
     transition-property: opacity;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     transition-duration: 250ms;
 }
-.chekbox-icon:checked {
-    fill: #F4F4FD;
+
+.native-chekbox:checked + .label-checked > .custom-chekbox .chekbox-icon {
     opacity: 1;
 }
 .native-chekbox:checked + .label-checked > .custom-chekbox {
     background-color: #404BBF;
     fill: #F4F4FD;
-    opacity: 1;
 }
 .custom-chekbox {
     display: flex;
